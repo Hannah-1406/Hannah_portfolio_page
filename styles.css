@@ -59,11 +59,21 @@ h2 {
 }
 
 img {
-    width: 400px;
-    max-width: 100%;
-    height: auto;
-    margin: auto;
-    display:block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 0 auto 20px; /* Centers it and adds space below */
+  display: block;
+  border-radius: 8px; /* Optional: softens the corners to match your cards */
+}
+
+/* Gives your boxes and image more room on phones */
+@media (max-width: 600px) {
+  section {
+    width: 92%;
+    padding: 15px;
+    box-sizing: border-box;
+  }
 }
 
 .project-item {
